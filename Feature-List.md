@@ -19,7 +19,7 @@
 * Logged in users can delete or edit reviews on this page, specific to the spot
 (Optional) Logged in users can send a message to the Host through the Spot's page.
 ## 6. Channels
-* Logged in users can live chat in any channel. (Bonus: Logged in users can be invited to private channels within a server. Users can post media in channels.)## 
+* Logged in users can live chat in any channel. (Bonus: Logged in users can be invited to private channels within a server. Users can post media in channels.
 * Admins can edit channel names. 
 ## 7. Live Chat
 * Logged in users can post messages that update the channel automatically without reloading the page.
