@@ -7,7 +7,7 @@
 ## 2. Hosting on Docker
 ## 3. Splash 
 * Landing page shows a signup/signin page.
-* Once logged in, user is directed to their friends page / a list of servers to join. 
+* Once logged in, user is directed to a list of servers to join. 
 ## 4. Server navbar
 * Users can browse through a list or servers they belong to.
 * Users can create servers by clicking the + button.
