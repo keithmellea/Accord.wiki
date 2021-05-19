@@ -1,7 +1,8 @@
 
 # **Database Schema**
 
-<a href="https://ibb.co/VN12www"><img src="https://i.ibb.co/z5MG666/Union.png" alt="Union" border="0"></a><br /><a target='_blank' href='https://the-crosswordsolver.com/maggies-mate-in-the-comics-5-letters'>maggie's hubby in comics crossword</a><br />
+<a href="https://ibb.co/VN12www"><img src="https://i.ibb.co/z5MG666/Union.png" alt="Union" border="0"></a>
+
 
 ## `users`
 
