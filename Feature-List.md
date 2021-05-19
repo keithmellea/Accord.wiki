@@ -21,7 +21,7 @@
 ## 6. Channels
 * Logged in users can live chat in any channel. (Bonus: Logged in users can be invited to private channels within a server. Users can post media in channels.)## 
 * Admins can edit channel names. 
-7. Live Chat
+## 7. Live Chat
 * Logged in users can post messages that update the channel automatically without reloading the page.
 * User who posted the message can edit or delete it.
 * Admins can also delete messages.
