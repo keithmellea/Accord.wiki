@@ -13,11 +13,9 @@
 * Users can create servers by clicking the + button.
 * Users can explore servers to join by clicking the compass button.
 ## 5. Server page
-* Logged in users can have two roles in a server: Admin and user. Admin have special privileges, such as setting up channels, banning people, etc. Admin is the user who created the server.
-* Users can browser through channels named for different purposes. 
-* Logged in users can be invited to a private server by anyone currently in the server. (Bonus: Public servers can be joined by looking through the explore tab on the navbar.)
-* Logged in users can delete or edit reviews on this page, specific to the spot
-(Optional) Logged in users can send a message to the Host through the Spot's page.
+* Logged in users can have two roles in a server: Admin and user. Admin have special privileges, such as setting up channels, kicking people, etc. Admin is the user who created the server.
+* Users can browse through channels named for different purposes. 
+* Public servers can be joined by looking through the explore tab on the navbar. (Bonus: Logged in users can be invited to a private server by anyone currently in the server).
 ## 6. Channels
 * Logged in users can live chat in any channel. (Bonus: Logged in users can be invited to private channels within a server. Users can post media in channels.
 * Admins can edit channel names. 
