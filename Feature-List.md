@@ -12,7 +12,7 @@
 * Users can browse through a list or servers they belong to.
 * Users can create servers by clicking the + button.
 * Users can explore servers to join by clicking the compass button.
-5. Server page
+## 5. Server page
 * Logged in users can have three roles in a server: owner, admin and user. Admin have special privileges, such as setting up channels, banning people, etc. Owners have all the same privileges as well as higher authority over admins. Only one owner per server; the one who created the server. 
 * Users can browser through channels named for different purposes. 
 * Logged in users can be invited to a private server by anyone currently in the server. (Bonus: Public servers can be joined by looking through the explore tab on the navbar.)
