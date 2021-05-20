@@ -23,10 +23,11 @@ This page displays the server navbar and a list of all the public servers availa
 ## `/servers/:id/`
 This page displays the server and it's channels.
 * `GET /servers/:id/`
+* `POST /servers/:id/delete`
 
-## `/servers/:id/channels/:id`
-This page the channel and it's chat.
-* `GET /servers/:id/`
+## `/channels/:id`
+This page displays the channel and it's chat.
+* `GET /channels/:id`
 
 ## `/servers/`
 This page displays all the public servers of the website
