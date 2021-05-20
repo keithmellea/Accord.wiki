@@ -6,7 +6,7 @@
   - When I'm on the `/signup` page:
     - I would like to be able to enter my email, username, preferred password, and confirmed password on a clearly laid out form.
     - I would like the website to log me in upon successful completion of the sign-up form.
-      - So that I can seamlessly access the site's functionality
+      - So that I can seamlessly access the site's functionality.
   - When I enter invalid data on the sign-up form:
     - I would like the website to inform me of the validations I failed to pass, and repopulate the form with my valid entries (except my password).
     - So that I can try again without needing to refill forms I entered valid data into.
@@ -17,7 +17,7 @@
   - When I'm on the `/login` page:
     - I would like to be able to enter my email and password on a clearly laid out form.
     - I would like the website to log me in upon successful completion of the log-in form.
-      - So that I can seamlessly access the site's functionality
+      - So that I can seamlessly access the site's functionality.
   - When I enter invalid data on the log-in form:
     - I would like the website to inform me of the validations I failed to pass, and repopulate the form with my valid entries (except my password).
       - So that I can try again without needing to refill forms I entered valid data into.
@@ -40,26 +40,36 @@
 
 ### Join Server
 - As a logged in user, I want to be able to join a server via an explore page.
-  - While on any page
-    -I can click the explore button to view a list of joinable servers
-    -I can then click on a specific server to join it
+  - While on any page:
+    -I can click the explore button to view a list of joinable servers.
+    -I can then click on a specific server to join it.
 
 ### Create Server
 - As a logged in user, I want to be able to create a server via an easy button on the server navbar.
-  - While on any page
-    - I can click the create button and be directed to a create server menu
+  - While on any page:
+    - I can click the create button and be directed to a create server menu.
     - Once I create the server, I want to be the admin, meaning I have the right to create channels and delete users/messages from the server.
 
 ### View Server
-- As a logged in user, I want to be able to view a specific server I belong to
-  - While on any page
-    - I can click the server's button and be directed to that specific server
+- As a logged in user, I want to be able to view a specific server I belong to.
+  - While on any page:
+    - I can click the server's button and be directed to that specific server.
 
 ### Chat
 - As a logged in user, I want to be able to chat in a specific channel on a specific server.
-  - While on the specific server page
-    - I want to click on the message bar and type out and send a message 
-    - I want to be able to delete or edit the message after I send it
+  - While on the specific server page:
+    - I want to click on the message bar and type out and send a message .
+    - I want to be able to delete or edit the message after I send it.
+
+## Channels
+
+## Create Channel
+- As a logged in user and the as the owner of the server, I want to be able to create a channel inside that owned server.
+
+## View Channel
+- As a logged in user, I want to be able to choose a specific channel.
+  - While on any channel:
+    - I want to be able to type and and send a message in the specified channel.
 
 
 
