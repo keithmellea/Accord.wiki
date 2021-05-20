@@ -11,3 +11,7 @@ List of user stories for each feature and their respective acceptance criteria
 ## [Database Schema](https://github.com/keithmellea/python-project/wiki/Database-Schema)
 
 Schema of the PostgreSQL database
+
+## [FrontEnd Routes](https://github.com/keithmellea/Accord/wiki/Frontend-Routes)
+
+Front End Routes
