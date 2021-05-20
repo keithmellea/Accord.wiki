@@ -14,4 +14,4 @@ Schema of the PostgreSQL database
 
 ## [FrontEnd Routes](https://github.com/keithmellea/Accord/wiki/Frontend-Routes)
 
-Front End Routes
+User-facing Routes
