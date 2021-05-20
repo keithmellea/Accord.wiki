@@ -28,6 +28,7 @@ This page displays the server and it's channels.
 ## `/channels/:id`
 This page displays the channel and it's chat.
 * `GET /channels/:id`
+* `POST /channels/:id/delete`
 
 ## `/servers/`
 This page displays all the public servers of the website
