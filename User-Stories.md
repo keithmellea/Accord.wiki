@@ -63,10 +63,10 @@
 
 ## Channels
 
-## Create Channel
+### Create Channel
 - As a logged in user and the as the owner of the server, I want to be able to create a channel inside that owned server.
 
-## View Channel
+### View Channel
 - As a logged in user, I want to be able to choose a specific channel.
   - While on any channel:
     - I want to be able to type and and send a message in the specified channel.
