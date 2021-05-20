@@ -39,27 +39,27 @@
 ## Servers 
 
 ### Join Server
-As a logged in user, I want to be able to join a server via an explore page.
- -While on any page
-  -I can click the explore button to view a list of joinable servers
-  -I can then click on a specific server to join it
+- As a logged in user, I want to be able to join a server via an explore page.
+  - While on any page
+    -I can click the explore button to view a list of joinable servers
+    -I can then click on a specific server to join it
 
 ### Create Server
-As a logged in user, I want to be able to create a server via an easy button on the server navbar.
- -While on any page
-  -I can click the create button and be directed to a create server menu
-  -Once I create the server, I want to be the admin, meaning I have the right to create channels and delete users/messages from the server.
+- As a logged in user, I want to be able to create a server via an easy button on the server navbar.
+  - While on any page
+    - I can click the create button and be directed to a create server menu
+    - Once I create the server, I want to be the admin, meaning I have the right to create channels and delete users/messages from the server.
 
 ### View Server
-As a logged in user, I want to be able to view a specific server I belong to
- -While on any page
-  -I can click the server's button and be directed to that specific server
+- As a logged in user, I want to be able to view a specific server I belong to
+  - While on any page
+    - I can click the server's button and be directed to that specific server
 
 ### Chat
-As a logged in user, I want to be able to chat in a specific channel on a specific server.
- -While on the specific server page
-  -I want to click on the message bar and type out and send a message 
-  -I want to be able to delete or edit the message after I send it
+- As a logged in user, I want to be able to chat in a specific channel on a specific server.
+  - While on the specific server page
+    - I want to click on the message bar and type out and send a message 
+    - I want to be able to delete or edit the message after I send it
 
 
 
