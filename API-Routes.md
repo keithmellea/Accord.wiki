@@ -9,39 +9,38 @@ This web app uses the following API routes to dynamically update the page to cre
 
   Edit: 
    - PUT /users/:id
+   - DELETE /users/:id
 
 
-## Bookshelves
-* A logged in user can add a Book to their Bookshelf by using a dropdown of existing Bookshelves.
+## Servers
+* A logged in user can create a server without a page reload by using the Create Server button which opens a modal.
   
-  Edit:  
-   - POST /bookshelves-to-books
-   - DELETE /bookshelves-to-books/:id
+  Create:  
+   - POST /servers
+   - DELETE /servers/:id
 
-
-## Reviews
-
-* A logged in user may create, edit or delete one of their own reviews.  This would add, alter or remove it from the list of visible reviews without causing a refresh/redirect.
-
-  Create: 
-   - POST /books/:id/reviews
+* A logged in user can join a server without a page reload by clicking on the Join Server button under a specific server in the Explore page.
   
   Edit:
-   - PUT /books/:id/reviews/:id
+  - POST /join_for_users
+  - POST /join_for_servers
+  - DELETE /join_for_users/:id
+  - DELETE /join_for_servers/:id
 
-  Delete:
-  - DELETE /books/:id/reviews/:id
+## Channels
 
-
-## ReadStatus
-* A logged in user can add a status to indicate whether they are "Read", "Currently Reading" or "Want to Read". Changing the status would not cause a refresh/redirect for the user. 
-
-
-  Create: 
-   - POST /books/:id/readstatus
+* A logged in admin can create a channel without a page reload by using the Add Channel button.
   
-  Edit:  
-   - PUT /books/:id/readstatus/:id
+  Create:  
+   - POST /channels
+   - DELETE /channels/:id
+
+## Chat
+
+* A logged in user belonging to a specific server can send a message in a specific channel without a pagae reload.
+
+  Create:
+  - POST /channels/:id/chats
 
 
 ## Tags
