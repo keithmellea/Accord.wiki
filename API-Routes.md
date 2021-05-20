@@ -46,13 +46,3 @@ This web app uses the following API routes to dynamically update the page to cre
   Edit:
   - POST /channels/:id/chats/:id
   - DELETE / channels/:id/chats/:id
-
-## Tags
-
-* A logged in user may add or remove a tag from a book without causing a refresh/redirect.
-
-  Create: 
-   - POST /books/:id/tags
-
-  Delete:
-  - DELETE /books/:id/tags/:id
