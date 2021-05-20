@@ -55,12 +55,6 @@
   - While on any page:
     - I can click the server's button and be directed to that specific server.
 
-### Chat
-- As a logged in user, I want to be able to chat in a specific channel on a specific server.
-  - While on the specific server page:
-    - I want to click on the message bar and type out and send a message .
-    - I want to be able to delete or edit the message after I send it.
-
 ## Channels
 
 ### Create Channel
@@ -70,6 +64,12 @@
 - As a logged in user, I want to be able to choose a specific channel.
   - While on any channel:
     - I want to be able to type and and send a message in the specified channel.
+
+## Chat
+- As a logged in user, I want to be able to chat in a specific channel on a specific server.
+  - While on the specific server page:
+    - I want to click on the message bar and type out and send a message .
+    - I want to be able to delete or edit the message after I send it.
 
 
 
