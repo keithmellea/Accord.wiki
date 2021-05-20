@@ -42,6 +42,10 @@ This web app uses the following API routes to dynamically update the page to cre
   Create:
   - POST /channels/:id/chats
 
+* A logged in user belonging to a specific server can edit or delete messages they've sent in a specific channel without a page reload.
+  Edit:
+  - POST /channels/:id/chats/:id
+  - DELETE / channels/:id/chats/:id
 
 ## Tags
 
