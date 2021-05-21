@@ -17,32 +17,17 @@
 
 * unique: true`
 
-## `join_for_users`
+## `usersservers`
 
 | Column Name      | Data Type | Details                       |
 |------------------|-----------|-------------------------------|
-| id               | Integer   | Not Null, Primary Key         |
-| user_id          | Integer   | Not Null, Foreign Key         |
-| server_id_unique | String(15)| Not Null, Foreign Key, unique |
+| user_id          | Integer   | Primary Key                   |
+| server_id        | String(15)| Primary Key                   |
 | created_at       | dateTime  | Not Null                      |
 | updated_at       | dateTime  | Not Null                      |
 
 
 * `user_id` references `users` table
-* `server_id_unique references `servers` table
-
-## `join_for_servers`
-
-| Column Name      | Data Type | Details                       |
-|------------------|-----------|-------------------------------|
-| id               | Integer   | Not Null, Primary Key         |
-| user_id_unique   | Integer   | Not Null, Foreign Key, unique |
-| server_id        | String(15)| Not Null, Foreign Key         |
-| created_at       | dateTime  | Not Null                      |
-| updated_at       | dateTime  | Not Null                      |
-
-
-* `user_id_unique` references `users` table
 * `server_id references `servers` table
 
 ## `servers`
