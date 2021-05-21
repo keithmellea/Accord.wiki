@@ -28,7 +28,7 @@
 | updated_at       | dateTime  | Not Null                      |
 
 
-* `userId` references `users` table
+* `user_id` references `users` table
 * `server_id_unique references `servers` table
 
 ## `join_for_servers`
@@ -42,8 +42,8 @@
 | updated_at       | dateTime  | Not Null                      |
 
 
-* `userId` references `users` table
-* `server_id_unique references `servers` table
+* `user_id_unique` references `users` table
+* `server_id references `servers` table
 
 ## `servers`
 
@@ -57,6 +57,9 @@
 | created_at      | dateTime   | Not Null              |
 | updated_at      | dateTime   | Not Null              |
 
+* `user_id` references `users` table
+* `category_id references `categories` table
+
 ## `categories`
 
 | Column Name | Data Type | Details                 |
@@ -68,13 +71,15 @@
 
 ## `channels`
 
-| Column Name | Data Type | Details                     |
-|------------------|-----------|------------------------|
-| id               | Integer   | Not Null, Primary Key  |
-| title            | String(15)| Not Null               |
-| main_contents_id | Integer   | Not Null, Foreign Key  |
-| created_at       | dateTime  | Not Null               |
-| updated_at       | dateTime  | Not Null               |
+| Column Name    | Data Type | Details                |
+|----------------|-----------|------------------------|
+| id             | Integer   | Not Null, Primary Key  |
+| title          | String(15)| Not Null               |
+| category_id  | Integer   | Not Null, Foreign Key  |
+| created_at     | dateTime  | Not Null               |
+| updated_at     | dateTime  | Not Null               |
+
+* `category_id ` references `categories` table
 
 ## `chats`
 
@@ -86,5 +91,5 @@
 | created_at    | dateTime  | Not Null               |
 | updated_at    | dateTime  | Not Null               |
 
-
+* `channel_id` references `categories` table
 
