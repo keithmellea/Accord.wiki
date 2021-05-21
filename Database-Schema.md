@@ -15,7 +15,7 @@
 | created_at      | dateTime   | Not Null              |
 | updated_at      | dateTime   | Not Null              |
 
-* unique: true`
+* unique: `true`
 
 ## `usersservers`
 
