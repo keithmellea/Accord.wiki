@@ -35,7 +35,7 @@ This web app uses the following API routes to dynamically update the page to cre
 
 ## Chat
 
-* A logged in user belonging to a specific server can send a message in a specific channel without a pagae reload.
+* A logged in user belonging to a specific server can send a message in a specific channel without a page reload.
 
   Create:
   - POST /channels/:id/chats
@@ -43,4 +43,4 @@ This web app uses the following API routes to dynamically update the page to cre
 * A logged in user belonging to a specific server can edit or delete messages they've sent in a specific channel without a page reload.
   Edit:
   - POST /channels/:id/chats/:id
-  - DELETE / channels/:id/chats/:id
+  - DELETE /channels/:id/chats/:id
