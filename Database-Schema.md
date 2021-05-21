@@ -60,7 +60,8 @@
 |----------------|-----------|------------------------|
 | id             | Integer   | Not Null, Primary Key  |
 | title          | String(15)| Not Null               |
-| category_id  | Integer   | Not Null, Foreign Key  |
+| category_id    | Integer   | Not Null, Foreign Key  |
+| server_id      | Integer   | Not Null, Foreign Key  |
 | created_at     | dateTime  | Not Null               |
 | updated_at     | dateTime  | Not Null               |
 
