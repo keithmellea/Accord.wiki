@@ -15,3 +15,6 @@ Schema of the PostgreSQL database
 ## [FrontEnd Routes](https://github.com/keithmellea/Accord/wiki/Frontend-Routes)
 
 User-facing Routes
+
+[API Routes](https://github.com/keithmellea/Accord/wiki/API-Routes)
+List of API routes
