@@ -66,6 +66,7 @@
 | updated_at     | dateTime  | Not Null               |
 
 * `category_id ` references `categories` table
+* `server_id ` references `servers` table
 
 ## `chats`
 
