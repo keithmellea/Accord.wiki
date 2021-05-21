@@ -22,10 +22,8 @@ This web app uses the following API routes to dynamically update the page to cre
 * A logged in user can join a server without a page reload by clicking on the Join Server button under a specific server in the Explore page.
   
   Edit:
-  - POST /join_for_users
-  - POST /join_for_servers
-  - DELETE /join_for_users/:id
-  - DELETE /join_for_servers/:id
+  - POST /usersservers
+  - DELETE /usersservers/:id
 
 ## Channels
 
