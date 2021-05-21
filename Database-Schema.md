@@ -28,7 +28,7 @@
 
 
 * `user_id` references `users` table
-* `server_id references `servers` table
+* `server_id` references `servers` table
 
 ## `servers`
 
@@ -43,7 +43,7 @@
 | updated_at      | dateTime   | Not Null              |
 
 * `user_id` references `users` table
-* `category_id references `categories` table
+* `category_id` references `categories` table
 
 ## `categories`
 
